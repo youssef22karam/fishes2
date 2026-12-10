@@ -1,0 +1,12 @@
+{
+  "file": "atlantic-mudskipper.webp",
+  "encoding": "base64",
+  "parts": [
+    "atlantic-mudskipper.part01.b64.txt",
+    "atlantic-mudskipper.part02.b64.txt",
+    "atlantic-mudskipper.part03.b64.txt",
+    "atlantic-mudskipper.part04.b64.txt"
+  ],
+  "bytes": 66866,
+  "sha256": "1fbbc73f83d1614b254fe5f5fbdebdf841912fcdbec4763c23ba42da626f860a"
+}

@@ -1,0 +1,14 @@
+{
+  "file": "peacock-flounder.webp",
+  "encoding": "base64",
+  "parts": [
+    "peacock-flounder.part01.b64.txt",
+    "peacock-flounder.part02.b64.txt",
+    "peacock-flounder.part03.b64.txt",
+    "peacock-flounder.part04.b64.txt",
+    "peacock-flounder.part05.b64.txt",
+    "peacock-flounder.part06.b64.txt"
+  ],
+  "bytes": 114946,
+  "sha256": "8f92a5cdf94121ab525909c68fa0db93095676c33aa1bd2c4dfb61259b750fae"
+}

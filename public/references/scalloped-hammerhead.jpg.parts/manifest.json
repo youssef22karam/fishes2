@@ -1,0 +1,16 @@
+{
+  "file": "scalloped-hammerhead.jpg",
+  "encoding": "base64",
+  "parts": [
+    "scalloped-hammerhead.part01.b64.txt",
+    "scalloped-hammerhead.part02.b64.txt",
+    "scalloped-hammerhead.part03.b64.txt",
+    "scalloped-hammerhead.part04.b64.txt",
+    "scalloped-hammerhead.part05.b64.txt",
+    "scalloped-hammerhead.part06.b64.txt",
+    "scalloped-hammerhead.part07.b64.txt",
+    "scalloped-hammerhead.part08.b64.txt"
+  ],
+  "bytes": 165641,
+  "sha256": "221ce227505e4f0ed63cae7ae46e2d2c75f8a262e5c1b4d03f18a0c1fa9c56d3"
+}

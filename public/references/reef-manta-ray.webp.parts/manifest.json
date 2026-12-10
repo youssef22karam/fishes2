@@ -1,0 +1,10 @@
+{
+  "file": "reef-manta-ray.webp",
+  "encoding": "base64",
+  "parts": [
+    "reef-manta-ray.part01.b64.txt",
+    "reef-manta-ray.part02.b64.txt"
+  ],
+  "bytes": 40600,
+  "sha256": "bd262b43b8b55dfa103ca4a08a62c45f61ee2098159ad2eb6a2ce49e86656181"
+}

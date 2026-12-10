@@ -1,0 +1,11 @@
+{
+  "file": "great-white-shark.webp",
+  "encoding": "base64",
+  "parts": [
+    "great-white-shark.part01.b64.txt",
+    "great-white-shark.part02.b64.txt",
+    "great-white-shark.part03.b64.txt"
+  ],
+  "bytes": 42542,
+  "sha256": "76a825140ea0c6182c02b4747f6ea4edf7f0f59efd663dc658ed1b1877e96e50"
+}

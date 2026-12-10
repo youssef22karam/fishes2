@@ -1,0 +1,18 @@
+{
+  "file": "ocean-sunfish.jpg",
+  "encoding": "base64",
+  "parts": [
+    "ocean-sunfish.part01.b64.txt",
+    "ocean-sunfish.part02.b64.txt",
+    "ocean-sunfish.part03.b64.txt",
+    "ocean-sunfish.part04.b64.txt",
+    "ocean-sunfish.part05.b64.txt",
+    "ocean-sunfish.part06.b64.txt",
+    "ocean-sunfish.part07.b64.txt",
+    "ocean-sunfish.part08.b64.txt",
+    "ocean-sunfish.part09.b64.txt",
+    "ocean-sunfish.part10.b64.txt"
+  ],
+  "bytes": 203649,
+  "sha256": "3d5203761231b35ebc9ac0062bc3251d7bd98162ef46ce2247abf96593a1c152"
+}

@@ -1,0 +1,12 @@
+{
+  "file": "longhorn-cowfish.webp",
+  "encoding": "base64",
+  "parts": [
+    "longhorn-cowfish.part01.b64.txt",
+    "longhorn-cowfish.part02.b64.txt",
+    "longhorn-cowfish.part03.b64.txt",
+    "longhorn-cowfish.part04.b64.txt"
+  ],
+  "bytes": 70282,
+  "sha256": "46bcfdd21a6fc7b84882fc14b210eea6750377f972985f98a49c25b9852f2de4"
+}

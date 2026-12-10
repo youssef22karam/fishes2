@@ -1,0 +1,204 @@
+/* A quieter instrument panel keeps the living specimen in focus. */
+:root { --panel: #0c1b25; --line: #203540; --cyan: #79ded8; }
+.lab-header { height: 73px; padding: 0 25px; background: #0a1720; gap: 24px; }
+.brand { gap: 12px; }
+.brand-mark { width: 40px; height: 40px; border-radius: 11px; background: #14323b; border-color: #2f5b64; box-shadow: none; }
+.brand strong { font-size: 21px; letter-spacing: -.75px; }
+.brand small { font-size: 8px; letter-spacing: .19em; margin-top: 6px; }
+.header-meta { font-size: 11px; color: #7f99a8; gap: 12px; }
+.header-actions { gap: 9px; }
+.header-actions .icon-button, .guide-button { height: 36px; }
+.guide-button { padding: 0 13px; font-size: 11px; }
+.engine-live { font-size: 11px; }
+.engine-live small { padding: 4px 6px; font-size: 9px; border: 1px solid #24515a; background: #102a32; }
+.generator-panel { width: 288px; }
+.field-panel { width: 316px; }
+.generator-top { padding: 14px 17px; }
+.panel-tabs { border-radius: 7px; padding: 3px; gap: 4px; }
+.panel-tabs button { height: 35px; font-size: 12px; font-weight: 650; }
+.panel-tabs button.selected { background: #173b43; color: #9ee8e2; box-shadow: inset 0 0 0 1px #35606b; }
+.left-scroll { padding: 19px 18px 22px; }
+.section-label { font-size: 10px; letter-spacing: .13em; font-weight: 750; color: #aec6d2; }
+.section-label svg { color: #7ec7d0; }
+.section-heading .muted { font-size: 9px; }
+.biome-grid { gap: 7px; margin-top: 13px; }
+.biome-card { min-height: 45px; border-radius: 6px; padding: 7px 8px; background: #12242f; border-color: #233844; gap: 8px; }
+.biome-card strong { font-size: 11px; font-weight: 670; }
+.biome-card small { font-size: 8.5px; margin-top: 4px; color: #7f9cae; }
+.biome-card svg { width: 16px; }
+.biome-card.selected { background: #183840; border-color: #6abebd; box-shadow: inset 3px 0 0 #7bded6; }
+.biome-card:hover { background: #19313c; border-color: #466976; }
+.show-more { font-size: 10px; margin-top: 8px; }
+.env-description { display: none; }
+.novelty-section, .preset-section, .lineage-section, .log-section { padding-top: 15px; margin-top: 16px; }
+.novelty-section .slider-control { margin-top: 10px; }
+.slider-head { font-weight: 600; }
+.novelty-section .slider-head { font-size: 11px; }
+.novelty-section p { font-size: 10px; line-height: 1.65; margin-top: 8px; }
+.novelty-section p strong { font-weight: 650; color: #b0d9d6; }
+.range-ends { margin-top: 3px; font-size: 8px; }
+.plan-pick { margin-top: 10px; font-size: 8.5px; letter-spacing: .09em; }
+.plan-pick select { min-height: 36px; border-radius: 5px; background: #102530; font-size: 11px; padding: 8px; }
+.preset-grid { margin-top: 12px; gap: 7px; }
+.preset { border-radius: 6px; min-height: 42px; background: #10212b; padding: 5px; }
+.preset svg { width: 30px; }
+.preset strong { font-size: 10px; }
+.preset small { margin-top: 3px; font-size: 8px; }
+.preset.active { background: #18323b; border-color: #4c7d83; }
+.generator-footer { padding: 14px 18px 16px; background: #0c1c25; box-shadow: none; gap: 8px; }
+.generate-button { min-height: 43px; background: #83e0d9; border-color: #95e5dd; border-radius: 6px; box-shadow: 0 2px 14px #55cbb410; font-size: 11px; font-weight: 800; transition: background .2s, transform .2s; }
+.generate-button:hover { background: #a1eee5; transform: translateY(-1px); }
+.secondary-button.surprise { min-height: 35px; border-radius: 6px; background: transparent; color: #a9c0cd; font-size: 10px; }
+.stage { background: #071c28; }
+.stage:has(.stage-bottom) .fish-canvas { mask-image: linear-gradient(#000 calc(var(--study-floor, 100%) - 10px), transparent calc(var(--study-floor, 100%) + 15px)); }
+.water-photo { filter: saturate(.68) brightness(.82); background-position: center 43%; }
+.water-vignette { background: linear-gradient(180deg,#081a269e,transparent 33%,transparent 66%,#05141eaa),radial-gradient(ellipse at 50% 45%,transparent 18%,#06172555 95%); }
+.stage-top { top: 20px; left: 24px; right: 24px; }
+.viewport-label { border: 0; padding: 0; background: none; font-size: 10px; letter-spacing: .04em; color: #a8c7d3; gap: 8px; }
+.stage-chips { gap: 11px; }
+.codex-chip { height: 28px; border: 0; border-left: 1px solid #43637165; background: transparent; border-radius: 0; padding-left: 12px; padding-right: 0; font-size: 9px; color: #82a3b1; backdrop-filter: none; gap: 5px; }
+.codex-chip b { font-size: 10px; color: #90c7bb; }
+.codex-chip svg { color: #78b3ad; }
+.codex-chip:hover { background: transparent; transform: none; }
+.sound-chip { background: transparent; border: 0; color: #84a9b7; width: 23px; backdrop-filter: none; }
+.view-tabs { border-radius: 6px; background: #0a2230ba; padding: 4px; gap: 1px; border-color: #365462; }
+.view-tabs button { padding: 5px 9px; font-size: 10px; font-weight: 600; border-radius: 3px; }
+.view-tabs button[aria-pressed='true'] { background: #28505b; box-shadow: inset 0 0 0 1px #4f8188; color: #c5f1eb; }
+.specimen-title { top: 99px; left: 30px; right: 30px; }
+@container (min-width: 620px) {
+  .stage[data-upright="true"] .specimen-title { right: auto; width: min(40%, 360px); }
+  .stage[data-upright="true"] .specimen-sci { flex-wrap: wrap; row-gap: 4px; }
+}
+.specimen-kicker { font-size: 9px; letter-spacing: .17em; color: #87c7c9; font-weight: 550; gap: 9px; }
+.specimen-kicker .live-dot { background: #87dcd2; box-shadow: none; }
+.title-line { background: #557c855c; width: 43px; }
+.specimen-title h1 { font-size: clamp(28px,4.4cqw,41px); margin: 11px 0 10px; letter-spacing: -.045em; font-weight: 690; line-height: 1.12; }
+.specimen-sci { gap: 10px; font-size: 11px; font-weight: 450; }
+.specimen-sci i { color: #a8c6cf; }
+.habitat-name { color: #7fa0b1; }
+.discovery-badge { font-size: 8px; letter-spacing: .1em; padding: 4px 8px; box-shadow: none !important; border-radius: 4px; background: transparent; margin-bottom: 12px; }
+.discovery-badge::after { display: none; }
+.discovery-badge[data-tier='mythic'] { animation: badge-in .5s ease-out both; background: #271e3540; }
+.magic-flash { opacity: .25; }
+.magic-flash::before, .magic-flash::after { display: none; }
+.detail-return { display: inline-flex; align-items: center; gap: 6px; font-size: 10px; color: #a8e5df; margin-top: 14px; pointer-events: auto; }
+.detail-return > svg { transform: rotate(180deg); }
+.detail-return span { margin-left: 5px; color: #6e9aa9; }
+.detail-return:hover span { color: #b4dcd9; }
+.stage-reticle { left: 20px; top: 34%; bottom: 24%; opacity: .7; font-size: 7px; }
+.camera-buttons { right: 25px; bottom: 173px; background: #0a202abf; border-color: #345462; border-radius: 6px; padding: 4px; }
+.camera-buttons .icon-button { width: 27px; height: 30px; }
+.stage-bottom { left: 24px; right: 24px; bottom: 19px; }
+.stage-hints { padding-bottom: 12px; font-size: 9px; color: #8daeba; font-weight: 450; }
+.stage-hints b { margin: 0 3px; font-weight: 450; }
+.stage-seed { font-size: 8px; letter-spacing: .1em; }
+.motion-deck { border-radius: 7px; border-color: #34515f; background: #0b202be8; box-shadow: none; padding: 13px 14px 15px; }
+.motion-heading { padding-bottom: 10px; }
+.motion-heading .section-label { font-size: 9px; letter-spacing: .13em; }
+.strike-button { background: #17353f; border-color: #375c66; border-radius: 4px; font-size: 9px; padding: 5px 8px; color: #a7d8d5; }
+.motion-grid { padding-top: 12px; gap: 15px; }
+.motion-grid .slider-head { font-size: 10px; }
+.motion-grid .slider-head output { font-size: 9px; }
+.motion-switch { font-size: 9px; font-weight: 550; color: #aabfca; gap: 6px; }
+.switch-track { width: 24px; height: 13px; border-color: #435d69; }
+.motion-switch[aria-checked='true'] .switch-track { background: #2b6c72; border-color: #4b9d9c; }
+.switches { column-gap: 10px; row-gap: 9px; padding-left: 15px; }
+.field-header { min-height: 73px; background: #0e1e28; padding: 16px 19px; }
+.field-header .section-label { font-size: 11px; font-weight: 700; }
+.field-subtitle { font-size: 9px; margin-top: 5px; padding-left: 23px; }
+.field-header .icon-button { background: transparent; border: 0; }
+.field-scroll { padding: 21px 19px; }
+.reference-photo { margin-top: 13px; border-radius: 6px; border-color: #36515c; }
+.reference-image { aspect-ratio: 1.75; }
+.reference-caption { font-size: 10px; font-weight: 600; padding: 24px 11px 11px; }
+.reference-note { font-size: 10px; line-height: 1.6; margin-top: 8px; }
+.field-section { margin-top: 19px; padding-top: 17px; }
+.profile-frame { margin-top: 13px; border-radius: 5px; border-color: #29424e; background: #0b1d28; }
+.profile-frame > svg { display: block; width: 100%; height: auto; }
+.profile-legend { font-size: 8px; margin: 9px 0 13px; gap: 10px; }
+.metric-grid { border: 0; border-radius: 0; background: transparent; }
+.metric-grid > div { padding: 3px 10px; }
+.metric-grid > div:first-child { padding-left: 0; }
+.metric-grid > div + div { border-color: #263f4b; }
+.metric-grid dt { font-size: 7px; letter-spacing: .09em; font-weight: 550; color: #7b99aa; }
+.metric-grid dd { font-size: 17px; font-weight: 600; color: #e0edf1; margin-top: 5px; }
+.metric-grid dd small { font-size: 8px; font-weight: 400; }
+.anatomy-list { margin-top: 9px; }
+.anatomy-list button { display: flex; align-items: center; width: 100%; gap: 10px; text-align: left; border-bottom: 1px solid #23394490; padding: 10px 0; transition: color .2s, background .2s; }
+.anatomy-list button:last-child { border-bottom: 0; }
+.anatomy-list .anatomy-number { font: 9px var(--mono); color: #5f8e99; align-self: flex-start; margin-top: 3px; }
+.anatomy-list button > span:nth-child(2) { flex: 1; min-width: 0; }
+.anatomy-list strong { display: block; font-size: 11px; font-weight: 650; color: #bfd3dc; }
+.anatomy-list small { display: block; font-size: 9px; color: #839eae; margin-top: 4px; line-height: 1.4; }
+.anatomy-list svg { color: #668c9a; flex: none; }
+.anatomy-list button:hover strong, .anatomy-list button.active strong { color: #9fe2d9; }
+.anatomy-list button:hover svg, .anatomy-list button.active svg { color: #9fe2d9; transform: translate(1px,-1px); }
+.specimen-notes h3 { font-size: 16px; font-weight: 650; }
+.species-prose { font-size: 10.5px; line-height: 1.8; color: #8ea9b8; }
+.lab-footer { height: 31px; padding: 0 20px; font-size: 9px; background: #09171f; color: #7693a3; }
+.lab-footer > span:first-child { color: #a0c7c5; }
+.lab-footer > span:first-child svg { width: 12px; }
+
+@container (max-width: 770px) {
+  .codex-chip { display: none; }
+  .motion-grid { gap: 10px; }
+  .switches { padding-left: 10px; gap: 7px; }
+}
+@container (max-width: 680px) {
+  .motion-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .switches { padding: 9px 0 0; }
+  .motion-deck { padding: 10px 12px 12px; }
+  .camera-buttons { bottom: 203px; }
+  .stage-top { left: 20px; right: 20px; }
+  .specimen-title { left: 24px; }
+  .stage-bottom { left: 20px; right: 20px; }
+}
+@container (max-width: 480px) {
+  .stage-chips { display: none; }
+  .stage-top { justify-content: center; top: 15px; }
+  .view-tabs { width: 100%; }
+  .view-tabs button { padding: 6px; font-size: 9px; }
+  .specimen-title { top: 83px; left: 22px; right: 22px; }
+  .specimen-title h1 { font-size: 31px; }
+  .stage-bottom { left: 13px; right: 13px; bottom: 14px; }
+  .camera-buttons { right: 14px; }
+  .specimen-kicker { font-size: 8px; }
+}
+@media (min-width: 1600px) {
+  .generator-panel { width: 300px; }
+  .field-panel { width: 340px; }
+  .left-scroll { padding-left: 22px; padding-right: 22px; }
+  .biome-card strong { font-size: 11px; }
+}
+@media (max-width: 1039px) {
+  .field-panel { width: min(330px,calc(100% - 43px)); }
+  .header-meta { display: none; }
+}
+@media (max-width: 719px) {
+  .lab-header { height: 63px; padding: 0 15px; gap: 8px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 34px; height: 34px; border-radius: 9px; }
+  .brand strong { font-size: 17px; }
+  .brand small { font-size: 6.5px; letter-spacing: .13em; margin-top: 5px; }
+  .header-actions { gap: 5px; }
+  .header-actions .icon-button, .guide-button { width: 30px; height: 32px; padding: 0; }
+  .header-actions > .icon-button:last-child { display: none; }
+  .generator-panel { width: min(300px,calc(100% - 44px)); }
+  .lab-footer { height: 28px; padding: 0 14px; }
+}
+@media (max-height: 820px) and (min-width: 720px) {
+  .lab-header { height: 64px; }
+  .generator-top { padding: 12px 16px; }
+  .left-scroll { padding-top: 14px; }
+  .biome-card { min-height: 46px; }
+  .biome-grid { gap: 6px; margin-top: 10px; }
+  .env-description { font-size: 10px; line-height: 1.5; }
+  .novelty-section, .preset-section, .lineage-section, .log-section { margin-top: 14px; padding-top: 13px; }
+  .novelty-section .slider-control { margin-top: 9px; }
+  .specimen-title { top: 86px; }
+  .stage-bottom { bottom: 15px; }
+  .stage-hints { padding-bottom: 9px; }
+  .field-header { min-height: 68px; }
+  .field-scroll { padding-top: 17px; }
+  .field-section { margin-top: 17px; padding-top: 16px; }
+}

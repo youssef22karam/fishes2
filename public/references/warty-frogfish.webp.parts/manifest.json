@@ -1,0 +1,10 @@
+{
+  "file": "warty-frogfish.webp",
+  "encoding": "base64",
+  "parts": [
+    "warty-frogfish.part01.b64.txt",
+    "warty-frogfish.part02.b64.txt"
+  ],
+  "bytes": 28262,
+  "sha256": "93962689219454f42787f5686e3b335db2dbb9b5dc671689997ed8121a3765d2"
+}

@@ -1,0 +1,11 @@
+{
+  "file": "swordfish.jpg",
+  "encoding": "base64",
+  "parts": [
+    "swordfish.part01.b64.txt",
+    "swordfish.part02.b64.txt",
+    "swordfish.part03.b64.txt"
+  ],
+  "bytes": 51693,
+  "sha256": "e5de7e9d973727c6f29eb9d6f7c957fe019249b1968858001642b26bd9d53d62"
+}

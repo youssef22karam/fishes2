@@ -1,0 +1,10 @@
+{
+  "file": "blue-shark.webp",
+  "encoding": "base64",
+  "parts": [
+    "blue-shark.part01.b64.txt",
+    "blue-shark.part02.b64.txt"
+  ],
+  "bytes": 26998,
+  "sha256": "d5be1f65c6f9dab962001a7cee9a4aafc7837cfd6f295bfe37a827e0202145c4"
+}

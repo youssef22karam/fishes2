@@ -1,0 +1,12 @@
+{
+  "file": "reef-water.jpg",
+  "encoding": "base64",
+  "parts": [
+    "reef-water.part01.b64.txt",
+    "reef-water.part02.b64.txt",
+    "reef-water.part03.b64.txt",
+    "reef-water.part04.b64.txt"
+  ],
+  "bytes": 82278,
+  "sha256": "cb3347ba9ec6792fc2c6fe1205abbfa81fc730d8ce7cdb6302495bf89f3adfec"
+}

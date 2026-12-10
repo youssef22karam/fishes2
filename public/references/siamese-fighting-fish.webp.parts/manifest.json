@@ -1,0 +1,10 @@
+{
+  "file": "siamese-fighting-fish.webp",
+  "encoding": "base64",
+  "parts": [
+    "siamese-fighting-fish.part01.b64.txt",
+    "siamese-fighting-fish.part02.b64.txt"
+  ],
+  "bytes": 21604,
+  "sha256": "2d6cef3fa6185ddd6128339cf02a2675c3ea7f3a80987ce6570c73af0df0c327"
+}

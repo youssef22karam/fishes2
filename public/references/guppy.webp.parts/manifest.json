@@ -1,0 +1,14 @@
+{
+  "file": "guppy.webp",
+  "encoding": "base64",
+  "parts": [
+    "guppy.part01.b64.txt",
+    "guppy.part02.b64.txt",
+    "guppy.part03.b64.txt",
+    "guppy.part04.b64.txt",
+    "guppy.part05.b64.txt",
+    "guppy.part06.b64.txt"
+  ],
+  "bytes": 106344,
+  "sha256": "fe6463ec4d570447326011e1d4b8a6f73e9716ebb064879cd3c644fc5029a1c5"
+}

@@ -1,0 +1,12 @@
+{
+  "file": "southern-stingray.webp",
+  "encoding": "base64",
+  "parts": [
+    "southern-stingray.part01.b64.txt",
+    "southern-stingray.part02.b64.txt",
+    "southern-stingray.part03.b64.txt",
+    "southern-stingray.part04.b64.txt"
+  ],
+  "bytes": 63496,
+  "sha256": "e26b8ea2e423aabd72fe520f384587c4b3abaeed3e08d1c48e24b4ab90a588ec"
+}
